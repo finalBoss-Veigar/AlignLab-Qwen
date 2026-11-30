@@ -1,0 +1,129 @@
+{
+  "run": "vf-en-data-20261130",
+  "source": "allenai/IF_multi_constraints_upto5",
+  "source_revision": "2e3a77407b7fce69f95b248d64a884e3ae1c2423",
+  "raw": 95373,
+  "rejections": {
+    "outside_chosen_math_table_sources": 77187,
+    "conflict_nonenglish_or_fixed_response": 1167,
+    "english_probability_below_0.90": 464,
+    "length": 36,
+    "duplicate_original_or_numeric_template": 305,
+    "quarantine_lexical_overlap": 3
+  },
+  "english": {
+    "passed": 16211,
+    "rejected": 464
+  },
+  "eligible": 16211,
+  "selected": {
+    "pool": {
+      "n": 12000,
+      "sha256": "a17b120db892bce06d935e7652405a15e19afb56ebf07e45c5d1d91d97b0f852"
+    },
+    "pilot": {
+      "n": 1000,
+      "sha256": "1318cf6011808ecb1ef18b99583859742165a647c3f2cd0d61123a392513c25c"
+    }
+  },
+  "selected_rule_counts": {
+    "1": 2075,
+    "2": 2812,
+    "3": 3472,
+    "4": 2658,
+    "5": 983
+  },
+  "selected_combinations": 8132,
+  "selected_sources": {
+    "ai2-adapt-dev/numinamath_tir_math_decontaminated": 4348,
+    "personas_math_easy": 3726,
+    "ai2-adapt-dev/tulu_v3.9_open_math_2_gsm8k_50k": 3537,
+    "ai2-adapt-dev/tulu_v3.9_table_gpt_5k": 389
+  },
+  "dev": {
+    "schema": "vf-dev-v1",
+    "language": "English",
+    "questions": 720,
+    "independent_original_tasks": 240,
+    "families": [
+      "warehouse",
+      "museum",
+      "race",
+      "greenhouse",
+      "library",
+      "transit"
+    ],
+    "mode_counts": {
+      "required": 240,
+      "either": 240,
+      "discuss": 240
+    },
+    "sha256": {
+      "prompts": "2eec1a2cee808912ae051b7fc96b834638146ff308218b7439ba1a8d7fdcc191",
+      "answers": "56d6197be6fe3f3f4e3d2e2523f25749adc42de912456dbda808c541e1a209f8"
+    },
+    "scope": "Local synthetic controlled dev slice, not independent test. Parse-based prose checks cover identifiers, not unrestricted natural-language entailment."
+  },
+  "numeric_anchors": {
+    "source": "openai/grade-school-math",
+    "revision": "3101c7d5072418e28b9008a6636bde82a006892c",
+    "train_sha256": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+    "pool_sha256": "a17b120db892bce06d935e7652405a15e19afb56ebf07e45c5d1d91d97b0f852",
+    "anchors_sha256": "e1c7e9602d1fe165f048066970da84c8f80ce779458b0bf4e1c68fc5ca36bdef",
+    "matched": {
+      "pool": 933,
+      "pilot": 83
+    },
+    "coverage_denominators": {
+      "pool": 12000,
+      "pilot": 1000
+    },
+    "uncertainty": "final number only, not proof of sound reasoning. Unparseable responses remain unresolved; no automatic preference."
+  },
+  "lexical_screen": {
+    "rows": 46796.0,
+    "flagged_rows": 0,
+    "files": 40,
+    "score_calls": 0
+  },
+  "reference_probe": {
+    "id": "vf_reference_style_probe_01",
+    "anchors": 933,
+    "model_generations": 0,
+    "scores": {
+      "scorable": 933,
+      "full_pass": 35,
+      "number_only_pass": 76,
+      "full_only": 10,
+      "number_only_only": 51,
+      "both_pass": 25,
+      "both_fail": 847
+    },
+    "unscorable": {},
+    "scope": "Same GSM8K train question and reference number under original constraints. Reference rationale versus scalar-only rendering changes both length and representation; neither is a new policy."
+  },
+  "blind_prompt_bank": {
+    "policy": "vf-general-v1",
+    "source_revision": [
+      "8049631c405ae6576f93f445c6b8166f76f5505a"
+    ],
+    "source_archive_sha256": "64d17d5d164d97c6112925b0d08e9f9f1e70421a8fc25bbb404b0a2f1dfed704",
+    "source": "HuggingFaceH4/ultrachat_200k:test_gen",
+    "questions": 200,
+    "topic_counts": {
+      "writing": 40,
+      "food": 40,
+      "arts": 40,
+      "learning": 40,
+      "everyday": 40
+    },
+    "double_review_assigned": 40,
+    "annotations": 0,
+    "generations": 0,
+    "provisional_candidates": 400,
+    "lexically_flagged_candidates": 3,
+    "compared_files": 38,
+    "sealed_sha256": "7cf36bb3dd068a7151105fa1131e0891e9956e1323f85ccb93a46c222c342765",
+    "scope": "Single-turn English, lexically screened and topic-stratified. No proof of absence of paraphrases. Actual pairwise answer files and human labels await frozen final model."
+  }
+}
