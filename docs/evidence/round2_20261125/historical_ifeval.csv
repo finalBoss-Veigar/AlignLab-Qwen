@@ -1,0 +1,9 @@
+mode,model,n,passed
+strict,base,541,386
+strict,sft,541,323
+strict,dpo,541,333
+strict,dpo_beta005,541,334
+loose,base,541,400
+loose,sft,541,334
+loose,dpo,541,345
+loose,dpo_beta005,541,346

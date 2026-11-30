@@ -1,0 +1,11 @@
+split,model,n,content,format,joint
+dev,base,200,22,119,21
+dev,old_sft,200,52,148,29
+dev,new_sft,200,14,100,14
+dev,generic,200,22,118,21
+dev,constraint,200,23,118,22
+final,base,400,82,295,82
+final,old_sft,400,95,347,95
+final,new_sft,400,96,349,96
+final,generic,400,83,296,83
+final,constraint,400,84,294,84
