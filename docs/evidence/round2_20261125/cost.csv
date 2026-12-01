@@ -1,0 +1,6 @@
+arm,run_id,dev_joint_of_200,final_joint_of_400,final_delta_pp,trainer_seconds,gpus,gpu_hours,scope
+base,unmodified,21,82,0.0,0,1,0.0,incremental
+old_sft,20261118T174102-7b49d6924c,29,95,3.25,5238.3528,1,1.455098,resumed segment only; lower bound
+new_sft,20261124T191706-a8a0fd0267,14,96,3.5,5805.24,1,1.6125666666666667,trainer section only
+generic,20261124T212309-29b70133ca,21,83,0.25,199.8081,1,0.055502249999999996,trainer section only
+constraint,20261124T213647-2d181b032f,22,84,0.5,198.5773,1,0.05516036111111111,trainer section only

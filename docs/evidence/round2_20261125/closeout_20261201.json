@@ -1,0 +1,147 @@
+{
+  "training_run": "20261130T172947-a9c5915a10",
+  "merged_manifest_sha256": "3a31f3ee4ac3d8fec0d5d002b64ee1a2b449454d3b013e928638a4ca8752de46",
+  "matched_history": {
+    "base_dev": {
+      "n": 200,
+      "historical_joint": 21,
+      "matched_joint": 13,
+      "gained": 2,
+      "lost": 10,
+      "delta_pp": -4.0
+    },
+    "new_sft_dev": {
+      "n": 200,
+      "historical_joint": 14,
+      "matched_joint": 13,
+      "gained": 0,
+      "lost": 1,
+      "delta_pp": -0.5
+    },
+    "constraint_dev": {
+      "n": 200,
+      "historical_joint": 22,
+      "matched_joint": 13,
+      "gained": 2,
+      "lost": 11,
+      "delta_pp": -4.5
+    },
+    "base_final": {
+      "n": 400,
+      "historical_joint": 82,
+      "matched_joint": 94,
+      "gained": 21,
+      "lost": 9,
+      "delta_pp": 3.0
+    },
+    "new_sft_final": {
+      "n": 400,
+      "historical_joint": 96,
+      "matched_joint": 94,
+      "gained": 0,
+      "lost": 2,
+      "delta_pp": -0.5
+    },
+    "constraint_final": {
+      "n": 400,
+      "historical_joint": 84,
+      "matched_joint": 94,
+      "gained": 21,
+      "lost": 11,
+      "delta_pp": 2.5
+    }
+  },
+  "anchored_development": {
+    "base": {
+      "rows": 720,
+      "original_tasks": 240,
+      "joint_count": 61,
+      "macro_joint": 0.08472222222222223,
+      "family_rates": {
+        "warehouse": {
+          "content": 0.20833333333333334,
+          "format": 0.3333333333333333,
+          "joint": 0
+        },
+        "museum": {
+          "content": 0.16666666666666666,
+          "format": 0.3333333333333333,
+          "joint": 0
+        },
+        "race": {
+          "content": 0.475,
+          "format": 0.5583333333333333,
+          "joint": 0.20833333333333334
+        },
+        "greenhouse": {
+          "content": 0.5083333333333333,
+          "format": 0.3333333333333333,
+          "joint": 0.2833333333333333
+        },
+        "library": {
+          "content": 0.20833333333333334,
+          "format": 0.3333333333333333,
+          "joint": 0
+        },
+        "transit": {
+          "content": 0.08333333333333333,
+          "format": 0.35833333333333334,
+          "joint": 0.016666666666666666
+        }
+      },
+      "code": "e2ed4c868e6fc7051e3d3b88b795dbfc70fae9b4"
+    },
+    "new_sft": {
+      "rows": 720,
+      "original_tasks": 240,
+      "joint_count": 198,
+      "macro_joint": 0.275,
+      "family_rates": {
+        "warehouse": {
+          "content": 0.44166666666666665,
+          "format": 0.6666666666666666,
+          "joint": 0.225
+        },
+        "museum": {
+          "content": 0.30833333333333335,
+          "format": 0.6416666666666667,
+          "joint": 0.175
+        },
+        "race": {
+          "content": 0.7666666666666667,
+          "format": 0.6666666666666666,
+          "joint": 0.48333333333333334
+        },
+        "greenhouse": {
+          "content": 0.55,
+          "format": 0.675,
+          "joint": 0.325
+        },
+        "library": {
+          "content": 0.3333333333333333,
+          "format": 0.6583333333333333,
+          "joint": 0.15833333333333333
+        },
+        "transit": {
+          "content": 0.2916666666666667,
+          "format": 0.8083333333333333,
+          "joint": 0.2833333333333333
+        }
+      },
+      "code": "e2ed4c868e6fc7051e3d3b88b795dbfc70fae9b4"
+    }
+  },
+  "pilot_measurement": {
+    "new_candidates": 8,
+    "generated_tokens": 5291,
+    "wall_seconds_after_load": 108.53835145942867,
+    "gpu_hours_after_load": 0.03014954207206352,
+    "peak_allocated_bytes": 15391814144,
+    "tokens_per_second": 48.74774610869008
+  },
+  "archive_sha256": "a4a030edd637b5c52cf0c136a0eb7e1460622b7c6bcec02365cb618dfee70841",
+  "finished_at": "2026-12-01T01:58:15.633501+08:00",
+  "historical_cases_rescored": 2400,
+  "anchored_responses_rescored": 1440,
+  "scope": "Synthetic diagnostics and development only. The pilot measures sampling cost."
+}
